@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Happy Birthday Surprise</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: "Poppins", sans-serif;
+      background: #ffeaf3;
+      color: #4b164c;
+      overflow-x: hidden;
+    }
+    header, footer {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+      text-align: center;
+    }
+    header {
+      font-size: 1.5rem;
+      font-weight: bold;
+      color: #d6336c;
+    }
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 20px;
+      text-align: center;
+    }
+    .card {
+      background: white;
+      border-radius: 20px;
+      padding: 20px;
+      margin: 20px auto;
+      box-shadow: 0 6px 16px rgba(0,0,0,0.1);
+    }
+    button {
+      background: #f06292;
+      color: white;
+      border: none;
+      padding: 12px 24px;
+      border-radius: 12px;
+      font-size: 1rem;
+      cursor: pointer;
+      margin: 8px;
+      transition: 0.3s;
+    }
+    button:hover { background: #e91e63; }
+    .hidden { display: none; }
+    .teddies, .pandas {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+    }
+    .teddy, .panda {
+      width: 120px;
+      height: 120px;
+      animation: float 4s ease-in-out infinite;
+    }
+    @keyframes float {
+      0%,100% { transform: translateY(-6px) rotate(-2deg); }
+      50% { transform: translateY(6px) rotate(2deg); }
+    }
+    .butterfly {
+      position: absolute;
+      top: 50%;
+      left: -50px;
+      width: 40px;
+      height: 30px;
+      animation: fly 12s linear infinite;
+    }
+    @keyframes fly {
+      0% { transform: translate(-50px,0) scale(0.8); opacity: 0; }
+      20% { opacity: 1; }
+      100% { transform: translate(110vw,-100px) scale(1); opacity: 0; }
+    }
+  </style>
+</head>
+<body>
+
+  <header>🎉 Happy Birthday 🎉Precious Girl</header>
+
+  <main>
+    
+    <!-- Home Page -->
+    <section id="home" class="card">
+      <h1>Happy Birthday, <span style="color:#d6336c;">Princess</span>! 💖</h1>
+      <p>A homepage full of pink, teddy bears, and magic. Tap below to open your surprise!</p>
+      <button onclick="showPage('surprise')">Open the Surprise 🎁</button>
+    </section>
+
+    <div class="teddies">
+      <img src="/image.png" class="teddy" alt="image01">
+      <img src="/images.jpg" class="teddy" alt="image02">
+      <img src="/download (1).jpg" class="teddy" alt="image03">
+    </div>
+
+    <!-- Surprise Page -->
+    <section id="surprise" class="card hidden">
+      <h2>A Beautiful Birthday Message ✨</h2>
+      <p>May your day be as lovely as a pink sunrise, as warm as a teddy hug, and as joyful as butterflies in spring. 🌸</p>
+      <p>— With love, your biggest fan 💞</p>
+      <button onclick="showPage('home')">⬅ Back</button>
+      <button onclick="alert('🎁 Surprise unlocked! You found the hidden gift!')">Reveal Gift 🎁</button>
+    </section>
+
+    <div class="pandas hidden" id="pandas">
+      <img src="/WhatsApp Image 2025-08-16 at 23.45.36_1daa6eb3.jpg" class="panda" alt="image04">
+      <img src="/WhatsApp Image 2025-08-16 at 23.45.37_69f127f4.jpg" class="panda" alt="image05">
+      <img src="/WhatsApp Image 2025-08-16 at 23.45.37_18b9ce6f.jpg" class="panda" alt="image06">
+    </div>
+
+    <!-- Butterflies -->
+    <div class="butterfly">🦋</div>
+    <div class="butterfly" style="animation-delay: 3s;">🦋</div>
+    <div class="butterfly" style="animation-delay: 6s;">🦋</div>
+  </main>
+
+  <footer>Made with love, sparkles, and teddy cuddles 🧸💝 
+    <br>Please God Show Her The Right Direction Whenever She Goes.Be With Her Help Her Whenevr She Had Problems I Wish She Wins In Her Life.
+  </footer>
+ <button>somthing special</button>
+ <br>
+ <a href="video.html"> click me </a>
+ <video width="560" height="315" src="/WhatsApp Video 2025-08-16 at 23.49.48_d6034b77.mp4" controls>MY VIDEO</video>
+  <script>
+    document.getElementById.textContent
+AbortSignal
+    function showPage(page) {
+      document.getElementById("home").classList.add("hidden");
+      document.getElementById("surprise").classList.add("hidden");
+      document.getElementById("pandas").classList.add("hidden");
+
+      if (page === "home") {
+        document.getElementById("home").classList.remove("hidden");
+      } else {
+        document.getElementById("surprise").classList.remove("hidden");
+        document.getElementById("pandas").classList.remove("hidden");
+      }
+    }
+  </script>
+  
+</body>
+</html>
